@@ -1,4 +1,4 @@
-const CACHE = 'h77-20261204-0056'
+const CACHE = 'h77-20261204-0102'
 const ARCHIVOS = ['./', 'index.html', 'manifest.json', 'icono-180.png', 'icono-192.png', 'icono-512.png']
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ARCHIVOS)).then(() => self.skipWaiting()))
